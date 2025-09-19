@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="fireworks">
+            <div class="firework firework-1"></div>
+            <div class="firework firework-2"></div>
+            <div class="firework firework-3"></div>
+            <div class="firework firework-4"></div>
+            <div class="firework firework-5"></div>
+            <div class="firework firework-6"></div>
+
+            <div class="sparkle"></div>
+            <div class="sparkle"></div>
+            <div class="sparkle"></div>
+            <div class="sparkle"></div>
+        </div>
+
+        <div class="container">
+            <a class="navbar-brand" href="#home">Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content animate__animated animate__fadeInLeft animate__slow">
+                        <h1>
+                            Hi, I'm <span class="text-custom">Gezelle Franz</span>
+                        </h1>
+                        <p class="lead">Information Technology Student</p>
+                        <p class="mb-4">
+                            Driven by creativity and enthusiasm, I am dedicated of developing innovative, user-centric web solutions while continuously advancing my skills through exploring emerging tools and technologies in the ever-evolving field of software development.
+                        </p>
+                        <a href="#about" class="btn btn-primary btn-lg">Learn More About Me</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="images/me.jpg" alt="Profile" class="profile-img animate__animated animate__zoomIn animate__delay-1s animate__slow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-11">
+                    <h2 class="section-title fade-in">About Me</h2>
+                </div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <div class="about-content fade-in">
+                        <p>My name is Gezelle Franz D. Maranan, a 20-year-old student from Ibabao, Cuenca, Batangas. I'm currently in my third year of studying Bachelor of Science in Information Technology, majoring in Network Technology at Batangas State University Lipa Campus. Admittedly, this wasn't my first choice major but through my everyday experiences, projects, and classes, my perspective has started to shift. What once felt unfamiliar has become a source of motivation. Now, it's something I genuinely want to pursue and see through with purpose and dedication.</p>
+                        <p>I'm not the most skilled or the most confident person in the room, but I'm learning and that matters. Every time I write code, explore a new tool, or solve a problem, I gain something valuable. I've worked with front-end technologies like HTML,CSS, and JavaScript, while also diving into PHP, SQL, and basic networking concepts. These skills are slowly coming together and helping me understand how technology shapes the world around us.</p>
+                        <p>This journey has taught me that progress isn't always fast or perfect sometimes it's quiet, messy, and gradual. But it's also rewarding. I've learned to show up, try, make mistakes, and improve. The more I explore this field, the more excited I get about where it could take me.I may not have everything figured out yet, but I'm growing and that's what matters most. I didn't expect to be on this path, but I'm glad I landed here. It's helping me build not just my technical abilities, but also a stronger sense of purpose and belief in myself.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center fade-in">
+                    <div class="about-stats">
+                        <div class="stat-item mb-4">
+                            <h3 class="text-primary">2</h3>
+                            <a class="nav-link" href="#projects"><p>Projects Completed</p></a>
+                        </div>
+                        <div class="stat-item mb-4">
+                            <h3 class="text-primary">3+</h3>
+                            <p>Years Learning</p>
+                        </div>
+                        <div class="stat-item mb-4">
+                            <h3 class="text-primary">5+</h3>
+                            <a class="nav-link" href="#skills"><p>Technologies Mastered</p></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2 class="section-title fade-in">My Skills</h2>
+                </div>
+            </div>
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6 ">
+                    <div class="skill-item fade-in" p-3 cuborder rounded shadow-sm w-100>
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h4>HTML5</h4>
+                        <p>Semantic markup and modern HTML5 features</p>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 84%"></div>
+                        </div>
+                        <small class="text-muted mt-2 d-block">84%</small>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-item fade-in">
+                        <div class="skill-icon">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h4>CSS3</h4>
+                        <p>Modern CSS with Flexbox, Grid, and animations</p>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 89%"></div>
+                        </div>
+                        <small class="text-muted mt-2 d-block">89%</small>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-item fade-in">
+                        <div class="skill-icon">
+                            <i class="fab fa-js-square"></i>
+                        </div>
+                        <h4>JavaScript</h4>
+                        <p>ES6+ features and DOM manipulation</p>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 70%"></div>
+                        </div>
+                        <small class="text-muted mt-2 d-block">70%</small>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-item fade-in">
+                        <div class="skill-icon">
+                            <i class="fab fa-bootstrap"></i>
+                        </div>
+                        <h4>Bootstrap</h4>
+                        <p>Responsive design and component framework</p>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 77%"></div>
+                        </div>
+                        <small class="text-muted mt-2 d-block">77%</small>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-item fade-in">
+                        <div class="skill-icon">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <h4>Git & GitHub</h4>
+                        <p>Version control and collaborative development</p>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 82%"></div>
+                        </div>
+                        <small class="text-muted mt-2 d-block">82%</small>
+                    </div>
+                </div>                
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-item fade-in">
+                        <div class="skill-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h4>Problem Solving</h4>
+                        <p>Analytical thinking and debugging complex issues</p>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 72%"></div>
+                        </div>
+                        <small class="text-muted mt-2 d-block">72%</small>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-item fade-in">
+                        <div class="skill-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h4>Creativity</h4>
+                        <p>UI/UX design and creative problem-solving approaches</p>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 77%"></div>
+                        </div>
+                        <small class="text-muted mt-2 d-block">77%</small>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-item fade-in">
+                        <div class="skill-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h4>Innovation</h4>
+                        <p>Creative solutions and emerging technology adoption</p>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 79%"></div>
+                        </div>
+                        <small class="text-muted mt-2 d-block">79%</small>
+                    </div>
+                </div>                
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-item fade-in">
+                        <div class="skill-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>Time Management</h4>
+                        <p>Project planning and deadline management</p>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 69%"></div>
+                        </div>
+                        <small class="text-muted mt-2 d-block">69%</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2 class="section-title fade-in">My Projects</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 col-md-6 mb-4">
+                    <div class="project-card ">
+                        <img src="images/commJobs.png" alt="Project 1" class="project-img">
+                        <div class="project-content">
+                            <h5>CommunityJobs: Local Employment Opportunities Simplified</h5>
+                            <p>CommunityJobs is dedicated to empowering local communities by connecting job seekers with employers, promoting sustainable economic development and the availability of quality employment opportunities.
+                                The platform streamlines the job application process, enhances accessibility for underserved populations, and supports the goals of SDG 8: Decent Work and Economic Growth.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">PHP</span>
+                                <span class="tag">SQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 mb-4 ">
+                    <div class="project-card ">
+                        <img src="images/tutorLinkUp.png" alt="Project 2" class="project-img">
+                        <div class="project-content">
+                            <h5>TutorLinkUp: Tutor Finder Platform</h5>
+                            <p>A student-developed platform at BatStateU-TNEU Lipa Campus connects struggling IT students with verified peer tutors within a safe and focused environment. 
+                                Featuring an easy-to-use interface, students can browse tutors by subject and request sessions, while an admin dashboard ensures tutor verification and platform quality. 
+                                The initiative promotes collaboration, leadership, and personal growth by strengthening academic support through peer learning, providing timely assistance especially during exams and project deadlines.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">Java</span>
+                                <span class="tag">SQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2 class="section-title text-white fade-in">Get In Touch</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="contact-info fade-in">
+                        <h4 class="mb-4">Have an Idea? Let's Build It.</h4>
+                        <p class="mb-4">Actively seeking opportunities to collaborate on impactful projects and initiatives. I’m open to partnerships that align with my skills and values, and I’m always interested in exploring how I can contribute to forward-thinking teams and organizations. Let's connect and create something valuable together.</p>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h6>Email</h6>
+                                <p>gezellefranz05@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h6>Phone</h6>
+                                <p>+63 929 536 9226</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h6>Location</h6>
+                                <p>Ibabao, Cuenca Batangas, Philippines</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="contact-form fade-in">
+                        <form id="contactForm"action = "https://formspree.io/f/mvgbepbb" method = "POST">
+                            <div class="mb-3">
+                                <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" name="subject" class="form-control" placeholder="Subject" required>
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" name="message" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="social-links mb-3">
+                        <a href="https://www.facebook.com/gezelle.franz.maranan"><i class="fab fa-facebook"></i></a>
+                        <a href="https://github.com/pransyk"><i class="fab fa-github"></i></a>
+                        <a href="https://x.com/mizuile"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/lia.stfuj/"><i class="fab fa-instagram"></i></a>
+                    </div>
+                    <p>&copy; 2025 Gezelle Franz Maranan . All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
